@@ -3200,13 +3200,9 @@ def print_notice(stream: str = "stderr") -> None:
     out = eprint if stream == "stderr" else sprint
     out(C.YELLOW + "=" * 72 + C.RESET)
     out(C.YELLOW + C.BOLD + " AUTHORIZED USE ONLY" + C.RESET)
-    out(C.YELLOW + " 403-Gone is a read-oriented access-control research tool. Use it only"
+    out(C.YELLOW + " 403-Gone is a access-control research tool. Use it only"
         + C.RESET)
-    out(C.YELLOW + " against systems you are explicitly authorized to assess. It does not"
-        + C.RESET)
-    out(C.YELLOW + " perform destructive actions, credential attacks, SSRF, or metadata"
-        + C.RESET)
-    out(C.YELLOW + " access, and never evades rate limits or hides scanning activity."
+    out(C.YELLOW + " against systems you are explicitly authorized to Test."
         + C.RESET)
     out(C.YELLOW + "=" * 72 + C.RESET)
     out("")
